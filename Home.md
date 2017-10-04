@@ -34,31 +34,25 @@ python3 app.py
 Post Feeds : http://0.0.0.0:4001/Usagefeed  
 
 > > 
->  [
->   {
+>  [{
 > >         "custid": "101",
 > >         "deviceid": "Dev101",
 > >         "id" : "2342545562456254626"
-> >     },
-> >         {
+> >     },{
 > >             "custid": "102",
 > >             "deviceid": "Dev102",
 > >                     "id" : "23425455624562dd54626"
 
-> >         },
-> >         {
+> >         },{
 > >         "custid": "101",
 > >         "deviceid": "Dev103",
 > >                 "id" : "234254556fgsfgbhs2456254626"
 
-> >     },
-> >         {
+> >     },{
 > >             "custid": "105",
 > >             "deviceid": "Dev102",
 > >                     "id" : "rere2342545562456254626"
-
-> >         }
-> ]
+> >         }]
 
 Get job status : http://0.0.0.0:4001/Usagefeed/261d6625-d18e-4945-85da-8f89ff388cf6  
 
