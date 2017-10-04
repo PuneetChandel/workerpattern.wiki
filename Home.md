@@ -41,13 +41,11 @@ Post Feeds : http://0.0.0.0:4001/Usagefeed
 > >     },{
 > >             "custid": "102",
 > >             "deviceid": "Dev102",
-> >                     "id" : "23425455624562dd54626"
-
+> >             "id" : "23425455624562dd54626"
 > >         },{
 > >         "custid": "101",
 > >         "deviceid": "Dev103",
 > >                 "id" : "234254556fgsfgbhs2456254626"
-
 > >     },{
 > >             "custid": "105",
 > >             "deviceid": "Dev102",
@@ -55,7 +53,10 @@ Post Feeds : http://0.0.0.0:4001/Usagefeed
 > >         }]
 
 Get job status : http://0.0.0.0:4001/Usagefeed/261d6625-d18e-4945-85da-8f89ff388cf6  
+- SUCCESS, RECEIVED OR STARTED
 
+9. To check mongo collection for all status:
+db.celery_taskmeta.find({}).sort({"date_done":-1})
 
 9 . freeze env to generate requirements.txt    
 pip freeze > requirements.txt    
